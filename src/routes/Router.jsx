@@ -3,6 +3,9 @@ import Header from "../components/Header/Header";
 import HomeLayout from "../layouts/HomeLayout";
 import HomePage from "../pages/HomePage/HomePage";
 import CategoryNews from "../pages/HomePage/CategoryNews/CategoryNews";
+import LoginPage from "../pages/LoginPage/LoginPage";
+import RegisterPage from "../pages/RegisterPage/RegisterPage";
+import AuthLayout from "../layouts/AuthLayout";
 
 const router = createBrowserRouter([
   {
@@ -19,7 +22,11 @@ const router = createBrowserRouter([
   },
   {
     path: "/auth",
-    element: <div>Auth Page</div>,
+    element: <AuthLayout></AuthLayout>,
+    children: [
+      { path: "/auth/login", element: <LoginPage></LoginPage> },
+      { path: "/auth/register", element: <RegisterPage></RegisterPage> },
+    ],
   },
   {
     path: "/news",

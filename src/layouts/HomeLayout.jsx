@@ -19,13 +19,13 @@ const HomeLayout = () => {
         </nav>
       </header>
       <main className="w-11/12 mx-auto gap-5 grid grid-cols-12 my-5">
-        <aside className="left_aside col-span-3">
+        <aside className="left_aside col-span-3 sticky top-0 h-fit">
           <LeftAside></LeftAside>
         </aside>
         <section className="main_content col-span-6">
           <Outlet />
         </section>
-        <aside className="right_aside col-span-3">
+        <aside className="right_aside col-span-3 sticky top-0 h-fit">
           <RightAside></RightAside>
         </aside>
       </main>
